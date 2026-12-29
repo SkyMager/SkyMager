@@ -1,6 +1,6 @@
 ![Chris Boyle · SkyMager | Software engineering and music production](artwork/sleeve.png)
 
-**I lead software teams and make records.** I started writing HTML in 1994, when getting an image on a web page was a pretty big deal. I also run a record label and have released two albums and a single.
+**I lead software teams and make records.** I started writing HTML in 1994, when getting an image on a web page was a pretty big deal. I also run a recording studio and have released two albums and a single.
 
 ## CGB Studio
 
